@@ -9,6 +9,7 @@ soong_config_module_type {
         "gralloc4",
         "udfps",
         "no_camera_custom_format",
+        "legacy_buffer_alignment",
         "default",
     ],
     properties: [
@@ -51,6 +52,9 @@ qtidisplay_cc_defaults {
         },
         no_camera_custom_format: {
             cflags: ["-DNO_CAMERA_CUSTOM_FORMAT"],
+        },
+        legacy_buffer_alignment: {
+            cflags: ["-DUSE_LEGACY_BUFFER_ALIGNMENT"],
         },
     },
 }

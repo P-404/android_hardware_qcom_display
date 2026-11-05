@@ -28,7 +28,11 @@
  */
 
 #ifndef QMAA
+#ifdef USE_LEGACY_BUFFER_ALIGNMENT
+#include <display/media/mmm_color_fmt_legacy.h>
+#else
 #include <display/media/mmm_color_fmt.h>
+#endif
 #endif
 
 #include <drm/drm_fourcc.h>

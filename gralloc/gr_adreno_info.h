@@ -31,7 +31,11 @@
 #define __GR_ADRENO_INFO_H__
 
 #ifndef QMAA
+#ifdef USE_LEGACY_BUFFER_ALIGNMENT
+#include <display/media/mmm_color_fmt_legacy.h>
+#else
 #include <display/media/mmm_color_fmt.h>
+#endif
 #endif
 
 #include "gr_utils.h"
