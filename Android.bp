@@ -8,6 +8,7 @@ soong_config_module_type {
         "llvmsa",
         "gralloc4",
         "udfps",
+        "no_camera_custom_format",
         "default",
     ],
     properties: [
@@ -47,6 +48,9 @@ qtidisplay_cc_defaults {
         },
         udfps: {
             cflags: ["-DUDFPS_ZPOS"],
+        },
+        no_camera_custom_format: {
+            cflags: ["-DNO_CAMERA_CUSTOM_FORMAT"],
         },
     },
 }
